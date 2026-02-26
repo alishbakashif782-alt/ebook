@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Transform your body with this proven keto program. Burn fat fast, boost energy, and feel amazing!">
+  <title>Keto Transformation Program</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body { margin:0; font-family: 'Roboto', sans-serif; line-height: 1.6; background: #f5f5f5; color: #333; }
+    a { text-decoration: none; }
+    header { background: linear-gradient(90deg,#4CAF50,#45a049); color: white; text-align: center; padding: 60px 20px; }
+    header h1 { font-size: 2.5rem; margin: 0; }
+    header p { font-size: 1.2rem; margin-top: 10px; }
+    .container { width: 90%; max-width: 1000px; margin: 40px auto; }
+    .section { background: white; margin-bottom: 30px; padding: 30px; border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,0.08); }
+    h2 { color: #4CAF50; margin-top:0; }
+    ul { list-style: none; padding-left: 0; }
+    ul li { margin-bottom: 10px; padding-left: 25px; position: relative; }
+    ul li::before { content: "✔"; position: absolute; left:0; color:#4CAF50; font-weight:bold; }
+    .cta-button { display: inline-block; background: #4CAF50; color: white; padding: 15px 30px; font-size: 1.2rem; border-radius: 8px; transition: 0.3s; margin-top: 15px; }
+    .cta-button:hover { background: #45a049; }
+    .testimonial { display:flex; align-items:center; margin:15px 0; padding: 15px; border-left:4px solid #4CAF50; border-radius: 8px; background:#f9f9f9; }
+    .testimonial img { width:50px; height:50px; border-radius:50%; margin-right:15px; }
+    .badges { display:flex; justify-content: space-around; flex-wrap: wrap; margin: 20px 0; }
+    .badge { text-align:center; margin:10px; }
+    .badge img { width:80px; height:auto; }
+    .countdown { text-align:center; font-size:1.5rem; color:#d32f2f; margin-top:20px; }
+    footer { text-align:center; padding:20px; background:#eee; font-size:0.9rem; color:#555; margin-top:40px; }
+    @media(max-width:600px){ header h1{font-size:2rem;} .testimonial{flex-direction:column; text-align:center;} .testimonial img{margin-bottom:10px;} }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Transform Your Body with Keto!</h1>
+  <p>Burn fat fast, gain energy, and feel amazing!</p>
+  <a href="https://www.alm3rfa.xyz/keto_sales#aff=lishayK007" target="_blank" class="cta-button">Start Your Transformation Now</a>
+  <div class="countdown" id="countdown"></div>
+</header>
+
+<div class="container">
+
+  <div class="section">
+    <h2>Why This Keto Program Works</h2>
+    <ul>
+      <li>Rapid fat burning without starving yourself</li>
+      <li>Boosts metabolism naturally</li>
+      <li>Simple steps you can follow at home</li>
+      <li>Trusted by thousands of happy users</li>
+    </ul>
+    <a href="https://www.alm3rfa.xyz/keto_sales#aff=lishayK007" target="_blank" class="cta-button">Join Now</a>
+  </div>
+
+  <div class="section">
+    <h2>Real Success Stories</h2>
+    <div class="testimonial">
+      <img src="https://i.pravatar.cc/50?img=12" alt="User">
+      <div>"I lost 12kg in just 2 months! This program really works." – Sarah L.</div>
+    </div>
+    <div class="testimonial">
+      <img src="https://i.pravatar.cc/50?img=34" alt="User">
+      <div>"Simple and effective. Highly recommend for anyone trying keto!" – Ahmed K.</div>
+    </div>
+    <div class="testimonial">
+      <img src="https://i.pravatar.cc/50?img=56" alt="User">
+      <div>"I never thought losing weight could be this easy." – Maria T.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Trusted by Experts</h2>
+    <div class="badges">
+      <div class="badge"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/CE_mark.svg/1200px-CE_mark.svg.png" alt="CE Certified"><p>CE Certified</p></div>
+      <div class="badge"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/ISO_9001_logo.svg/1200px-ISO_9001_logo.svg.png" alt="ISO 9001"><p>ISO 9001</p></div>
+      <div class="badge"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Good_Housekeeping_seal_logo.png/800px-Good_Housekeeping_seal_logo.png" alt="Good Housekeeping"><p>Good Housekeeping</p></div>
+    </div>
+    <a href="https://www.alm3rfa.xyz/keto_sales#aff=lishayK007" target="_blank" class="cta-button">Claim Your Spot Today</a>
+  </div>
+
+  <div class="section">
+    <h2>Don’t Miss Out!</h2>
+    <p>Thousands are already transforming their bodies. Act now before this exclusive offer expires!</p>
+    <a href="https://www.alm3rfa.xyz/keto_sales#aff=lishayK007" target="_blank" class="cta-button">Get Started Now</a>
+  </div>
+
+</div>
+
+<footer>
+  &copy; 2026 Keto Transformation Program. All Rights Reserved.
+</footer>
+
+<script>
+  // Countdown Timer
+  const countdownEl = document.getElementById('countdown');
+  const endDate = new Date();
+  endDate.setHours(endDate.getHours() + 24); // 24-hour countdown
+  function updateCountdown() {
+    const now = new Date();
+    const diff = endDate - now;
+    if(diff <= 0){ countdownEl.innerHTML = "Offer ends soon!"; return; }
+    const hrs = Math.floor(diff / 1000 / 60 / 60);
+    const mins = Math.floor((diff / 1000 / 60) % 60);
+    const secs = Math.floor((diff / 1000) % 60);
+    countdownEl.innerHTML = `Hurry! Offer ends in ${hrs}h ${mins}m ${secs}s`;
+  }
+  setInterval(updateCountdown, 1000);
+  updateCountdown();
+</script>
+
+</body>
+</html>
